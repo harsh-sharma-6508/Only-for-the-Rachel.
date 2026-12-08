@@ -1,0 +1,718 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELAVÉRA — Elegance Begins With You</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3389fdd6c3d05f5f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E1B18',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#33302C',
+        'on-primary-container': '#F7EFEA',
+        'secondary': '#76592D',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFD7A0',
+        'on-secondary-container': '#291800',
+        'tertiary': '#4A4642',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#625D5A',
+        'on-tertiary-container': '#F3F0F2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'accent': '#C6A87C',
+        'background': '#FBF9F6',
+        'on-background': '#1B1C1A',
+        'surface': '#FBF9F6',
+        'surface-dim': '#DBDAD7',
+        'surface-bright': '#FBF9F6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F3F0',
+        'surface-container': '#EFEEEB',
+        'surface-container-high': '#EAE8E5',
+        'surface-container-highest': '#E4E2DF',
+        'on-surface': '#1B1C1A',
+        'surface-variant': '#EBE1D8',
+        'on-surface-variant': '#4C4640',
+        'outline': '#7D766F',
+        'outline-variant': '#CEC5BD',
+        'inverse-surface': '#30312F',
+        'inverse-on-surface': '#F2F0ED',
+        'inverse-primary': '#CCC5C0',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-primary text-on-primary py-2 px-gutter-lg text-center">
+      <p data-design-text-token="label-md" class="font-label text-label-md tracking-wider">
+        Curated Exclusively for Rachel · Complimentary Pan-India Express Delivery
+      </p>
+    </div>
+
+    <!-- Sticky Header & Shell -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-3 shrink-0 group">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#1E1B18" stroke-width="1.2"></circle>
+            <circle cx="20" cy="20" r="15" stroke="#C6A87C" stroke-width="0.8" stroke-dasharray="2 2"></circle>
+            <path d="M14 13H24M14 20H22M14 27H24M14 13V27" stroke="#1E1B18" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M21 15L24.5 25L28 15" stroke="#C6A87C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-primary tracking-widest leading-none">ELAVÉRA</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary tracking-widest mt-0.5">Only for Rachel</span>
+          </div>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-5 shrink-0">
+          <a href="#categories" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change shrink-0">Makeup</a>
+          <a href="#categories" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change shrink-0">Skincare</a>
+          <a href="#categories" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change shrink-0">Haircare</a>
+          <a href="#categories" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change shrink-0">Hair Accessories</a>
+          <a href="#story" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change shrink-0">Our Story</a>
+          <a href="#ritual" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change shrink-0">Ritual Finder</a>
+        </nav>
+
+        <!-- Search & Utility Actions -->
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: searchbar-standard -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="hidden md:flex items-center w-48 xl:w-56 rounded-full bg-surface-container-low px-3.5 py-2 border border-outline-variant focus-within:border-primary transition-colors duration-state-change" onsubmit="event.preventDefault();">
+            <input id="desktop-search-input" type="search" aria-label="Search ELAVÉRA" placeholder="Search kajal, serums..." class="w-full bg-transparent border-none p-0 text-body-sm text-on-surface placeholder:text-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center text-on-surface-variant hover:text-primary ml-2">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+            </button>
+          </form>
+
+          <!-- COMPONENT: button-icon (Wishlist) -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant transition-colors duration-state-change hover:bg-surface-variant shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+          </button>
+
+          <!-- Shopping Bag Button -->
+          <button id="bag-toggle-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleBagDrawer(true)" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-5 py-2.5 font-label text-label-md transition-colors duration-state-change hover:bg-primary-container shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-md">Bag (<span id="bag-count" class="tabular-nums">2</span>)</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section: Magazine Editorial Stack -->
+      <section class="max-w-7xl mx-auto px-gutter-xl pt-12 pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary tracking-widest">
+              Beauty Is Yours · Confidence Is Yours
+            </span>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">
+              Elegance Begins With You.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              ELAVÉRA celebrates the quiet power of being true to yourself. Crafted in India for luminous skin, expressive makeup, botanical haircare, and artisanal silk &amp; pearl hair accessories.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#bestsellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-7 py-3.5 font-label text-label-lg transition-colors duration-state-change hover:bg-primary-container">
+                <span data-design-text-token="label-lg">Explore Collections</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#ritual" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-7 py-3.5 font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container-low">
+                <span data-design-text-token="label-lg">Find Your Ritual</span>
+              </a>
+            </div>
+
+            <!-- Subtle Editorial Highlights -->
+            <div class="grid grid-cols-3 gap-6 pt-6 border-t border-outline-variant max-w-lg">
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">100% Vegan</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Clean Indian botanicals</p>
+              </div>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">24 Shades</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Indian undertone matched</p>
+              </div>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">Pan-India</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">48h express dispatch</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Editorial Portrait -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-xl overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNSHOyvILhlM2ugYBEArO9PgSbP5FT-hoErn_tCiH3t4t7dUmY7rya0yRTnBQp0X2Mwz8elNuP3tx5dWJKQ_euNLmZkKLLOa934w3WO2hRLzKjvabSYVZSYM4AZO5GoOBXHri7Q_0l5B9tufozjIEe-3MbARj-3L-RwyAnAn9m4H6lcAMJVw8iQ5Uip1h9Lh0pnYcxioLORWbiuhXXohM8UrgvxTFXv5Qnt23Iwh-I2KMyH4jdwPJbTw" alt="Indian woman wearing ELAVÉRA deep burgundy velvet lipstick and pearl hair pin" class="w-full aspect-[3/4] object-cover" data-stitch-original-src="763550ddc907e8ff===../../images/hero_editorial.jpg">
+              <div class="p-5 bg-surface-container-lowest border-t border-outline-variant flex items-center justify-between gap-4">
+                <div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Featured Muse Edit</span>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Velvet Sindoor &amp; Pearl Pin Set</p>
+                </div>
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-primary tabular-nums shrink-0">₹2,650</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four Core Pillars: Makeup, Skincare, Haircare, Hair Accessories -->
+      <section id="categories" class="bg-surface-container-low py-16">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">Curated Departments</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md text-on-surface mt-1">
+                Everything You Adore, Thoughtfully Crafted
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+              Dedicated ateliers for every ritual—from weightless velvet lipsticks to pure mulberry silk hair accessories.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Category 1: Makeup -->
+            <a href="#bestsellers" onclick="filterProducts(&#39;Makeup&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg bg-surface-container-lowest p-4 gap-4 transition-colors duration-state-change hover:bg-surface-container">
+              <div class="aspect-[4/3] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFKCWmMt16mP2pr_uUeFaqYy1EFOmyGbISaLXTLn9loDef6z1lPCLhO3Kx1bS6NZ0hN2eNA9DVh1Nx3VuuCBs4jcOqP6yTVyEgPWmOlRSNp5pQi-tUqQGZcI17MbR4sOxMqQZe384mAXSCSuNq-EebGxqqf77l84_cy2G73QgJr7PUPhXQZuhJWztyf0sLOg9NJLGCJHmaM0A257eLWMpwhUO1wFs_UBV3rIP3_vvT01IOMxk" alt="ELAVÉRA Luxury Makeup Collection" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="360b02b4c7abb557===../../images/cat_makeup.jpg">
+              </div>
+              <header class="flex items-center justify-between gap-2 mt-auto">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Makeup</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Velvet lips, kajal &amp; silk tints</p>
+                </div>
+                <span class="material-symbols-outlined text-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+            </a>
+
+            <!-- Category 2: Skincare -->
+            <a href="#bestsellers" onclick="filterProducts(&#39;Skincare&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg bg-surface-container-lowest p-4 gap-4 transition-colors duration-state-change hover:bg-surface-container">
+              <div class="aspect-[4/3] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZCX9f5TqkNnC93CAFR4KQATZMXfsfmE7ZLbqGcqnUNANpU9mZCCN2RLmtO0KuY2K973orYQY9VVkPKuJDX-kLdCpDXwrGv6nvJX69BmornFcwwRs7dMYh87pPAIslTGp4fU9KudzWrC3ciBRNCbIG4Zt8hSh-5INIE1blN8Glr7AV0F-GwcbKMRwNMg0hZAaxNCSDp5XtLttIK66amN2gqQ4bpthfxIuI6QTARNnrsGUFu39Ozw" alt="ELAVÉRA Ayurvedic-Modern Skincare" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="4c8969dfb2233816===../../images/cat_skincare.jpg">
+              </div>
+              <header class="flex items-center justify-between gap-2 mt-auto">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Skincare</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Saffron serums &amp; rose mists</p>
+                </div>
+                <span class="material-symbols-outlined text-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+            </a>
+
+            <!-- Category 3: Haircare -->
+            <a href="#bestsellers" onclick="filterProducts(&#39;Haircare&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg bg-surface-container-lowest p-4 gap-4 transition-colors duration-state-change hover:bg-surface-container">
+              <div class="aspect-[4/3] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCruZ-oKKML8peJDcn0eawcvTNxWjFXdi2jRDEewAX99SKm5KnBbNaDg5Ja0eQ_6AHHITxticRHD7a_t-L6kP6TcUR_XBJGWq2RLNabAWdBfdMgg7xkp4U0M9f7vC7TKFBilxLhmeogCxp2JYNoLm_veMTIniyiJ43pHzOr2OKSNRbDrdY26RCwSRgy8L310PL9bD1zL7lLNRFpcDGgXrEUJSDkXOXokt-P6IdU3JEjnr_ow_Uu0g" alt="ELAVÉRA Botanical Haircare" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="5a3bef6dae37ad62===../../images/cat_haircare.jpg">
+              </div>
+              <header class="flex items-center justify-between gap-2 mt-auto">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Haircare</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Botanical elixirs &amp; silk masks</p>
+                </div>
+                <span class="material-symbols-outlined text-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+            </a>
+
+            <!-- Category 4: Hair Accessories -->
+            <a href="#bestsellers" onclick="filterProducts(&#39;Hair Accessories&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg bg-surface-container-lowest p-4 gap-4 transition-colors duration-state-change hover:bg-surface-container">
+              <div class="aspect-[4/3] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhYaVnjf31erovqC-7biVwGh-hMSqEgOlBDh8X6GDDW5BhG-kKH9prVLYe4mF_NxXLqqH1miZgMw6q-37W68QKNhZ7B8N2Hr9PDKUvle83pAoEF7_NW5uMwT2-eyVUVD0tFrcINCaOTeJD8MIPm-GqQWz7SaAaaXx-dgsZr50jBRwnb1AzyN4bsGwqrEZ9Vv8e0UH9tm5xhXdMbTiq7M5BKUzzdYyfEVqoRekTQOeAWcHHZ8iLZWZqntQgXf4dfg" alt="ELAVÉRA Silk Scrunchies &amp; Pearl Hair Pins" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="10876e43a2c9ddcb===../../images/cat_hair_accessories.jpg">
+              </div>
+              <header class="flex items-center justify-between gap-2 mt-auto">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Hair Accessories</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Mulberry silk &amp; pearl pins</p>
+                </div>
+                <span class="material-symbols-outlined text-primary transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bestsellers & Interactive Filterable Product Showcase -->
+      <section id="bestsellers" class="max-w-7xl mx-auto px-gutter-xl py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">The Atelier Edit</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">
+              Most Loved Across India
+            </h2>
+          </div>
+
+          <!-- Filter Chips -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter bestsellers by category">
+            <button type="button" onclick="filterProducts(&#39;All&#39;)" data-filter="All" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">All</span>
+            </button>
+            <button type="button" onclick="filterProducts(&#39;Makeup&#39;)" data-filter="Makeup" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center rounded-full bg-surface-container-low text-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change hover:bg-surface-variant">
+              <span data-design-text-token="label-md">Makeup</span>
+            </button>
+            <button type="button" onclick="filterProducts(&#39;Skincare&#39;)" data-filter="Skincare" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center rounded-full bg-surface-container-low text-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change hover:bg-surface-variant">
+              <span data-design-text-token="label-md">Skincare</span>
+            </button>
+            <button type="button" onclick="filterProducts(&#39;Haircare&#39;)" data-filter="Haircare" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center rounded-full bg-surface-container-low text-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change hover:bg-surface-variant">
+              <span data-design-text-token="label-md">Haircare</span>
+            </button>
+            <button type="button" onclick="filterProducts(&#39;Hair Accessories&#39;)" data-filter="Hair Accessories" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center rounded-full bg-surface-container-low text-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change hover:bg-surface-variant">
+              <span data-design-text-token="label-md">Hair Accessories</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Product 1: Makeup -->
+          <article data-category="Makeup" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col justify-between rounded-lg bg-surface-container-lowest p-4 gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[3/4] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCb8Xm4YBEAzz2F19p3uhrvbdE-tM8SQnp6db2C52yeuDqfF2GcmNwuHGmE4qnFcwVl2c5RDuC_F_KlFU3soJL453eOsjTw8Trap8XMTx26nH3HWv81eWQlqnsGJFAsQ1S409B4ppW_57Bx5mJkXpiyA5AJsG6vCrriKCBYrBwFfvV7gXTeKVfPbvgXJW6pwu7a8uIOLWSTjohu_31XNpotZHyPeFP9biUL3cuiO_JcDWIdi7w_Z7P" alt="Velvet Véra Matte Lipstick" class="w-full h-full object-cover" data-stitch-original-src="15be82bca307811f===../../images/prod_lipstick.jpg">
+              </div>
+              <header class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Makeup</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Velvet Véra Matte Lipstick</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Shade 01 · Royal Burgundy</p>
+              </header>
+            </div>
+            <footer class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹1,450</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">4.9 ★ (184)</span>
+              </div>
+              <button type="button" onclick="addToBag(&#39;Velvet Véra Matte Lipstick&#39;, 1450, &#39;../../images/prod_lipstick.jpg&#39;)" class="w-full rounded-full bg-primary text-on-primary py-2.5 px-4 font-label text-label-md transition-colors duration-state-change hover:bg-primary-container">
+                <span data-design-text-token="label-md">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 2: Skincare -->
+          <article data-category="Skincare" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col justify-between rounded-lg bg-surface-container-lowest p-4 gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[3/4] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe6r3DTr8RHejHh76lcEoRSKHRCxIF3jyBjjzWdKYHslBWewL3vufzeJEg__9tM6pBTS3wlCj3BvGwK35Rku_3eOHZ_aWtbdbmBC5nJww8nVjZ57HHhvjjJ8xHGbu13XUM3AhDn2X67IsiQtHHyEGgALVxlUuZ05Of18ioWspeqz3KnNaAM7h8mqc0QKufUldDy41ySslf7JJC-Os7YyuvgWSIQ6wwuARhf4Rapxyq-pb868M" alt="Kumkumadi Saffron Radiance Serum" class="w-full h-full object-cover" data-stitch-original-src="235b67bdc6250c7d===../../images/prod_serum.jpg">
+              </div>
+              <header class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Skincare</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Kumkumadi Saffron Serum</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kashmiri saffron &amp; 24k glow</p>
+              </header>
+            </div>
+            <footer class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹2,850</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">5.0 ★ (312)</span>
+              </div>
+              <button type="button" onclick="addToBag(&#39;Kumkumadi Saffron Serum&#39;, 2850, &#39;../../images/prod_serum.jpg&#39;)" class="w-full rounded-full bg-primary text-on-primary py-2.5 px-4 font-label text-label-md transition-colors duration-state-change hover:bg-primary-container">
+                <span data-design-text-token="label-md">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 3: Haircare -->
+          <article data-category="Haircare" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col justify-between rounded-lg bg-surface-container-lowest p-4 gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[3/4] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiTzQdqCbo7hl9oLJgVho-oBv0UuqkhvNpiiBCrVVuAcRbJgzhhtaJRtGbxv5LgjlFW7hFve8yAlKd7-JnaR7eCkL7YfT0LGDX3IuK4KNuN6_pKZkhuEDDFSSL1oW8xb4Oqoo03mwEbNSomuMzGaKCGQ2hXJZ2GW3WczuOyX4npiYnzf9GxBlN9JIe_iVeizcbQHAt2lurMzG-zPkDTT-peVdhdifu8cgQWcOdnEc-kFxbqEzy9L1sZiQx" alt="Hibiscus &amp; Bhringraj Hair Elixir" class="w-full h-full object-cover" data-stitch-original-src="1f64bd8fffcc8c85===../../images/prod_hair_elixir.jpg">
+              </div>
+              <header class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Haircare</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Hibiscus Silk Hair Elixir</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Weightless shine &amp; root strength</p>
+              </header>
+            </div>
+            <footer class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹1,650</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">4.8 ★ (149)</span>
+              </div>
+              <button type="button" onclick="addToBag(&#39;Hibiscus Silk Hair Elixir&#39;, 1650, &#39;../../images/prod_hair_elixir.jpg&#39;)" class="w-full rounded-full bg-primary text-on-primary py-2.5 px-4 font-label text-label-md transition-colors duration-state-change hover:bg-primary-container">
+                <span data-design-text-token="label-md">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 4: Hair Accessories -->
+          <article data-category="Hair Accessories" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card flex flex-col justify-between rounded-lg bg-surface-container-lowest p-4 gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[3/4] w-full rounded overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW5CHGUrKW6C1z9jw7rhxp6VE72OLGU3RsmzFjLuXo1eYLnL6XwdP6MQXhrpLmzFhbVIQipbktFICq4Ndi7F2A8wpKOWyCRV6hJWb49USoMwlHMaC52lZWt--5EFdRcFwl1O_PHY9_lZD2MJG8TsE9sSA5KK3exWgPTkG61Wgfx5ASCH7L16pU2SjZMHtptzvz-k0TzY0MMG2dBIJ0zNu0vBKQgYiNB_DLKYQpmTu5eVFYvb1JDyW_" alt="Noor Pearl Claw &amp; Mulberry Silk Scrunchie Set" class="w-full h-full object-cover" data-stitch-original-src="f789f1b7a8d12fb4===../../images/prod_silk_pin.jpg">
+              </div>
+              <header class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Hair Accessories</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Noor Pearl &amp; Silk Duo</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">22-momme mulberry silk &amp; brass</p>
+              </header>
+            </div>
+            <footer class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹1,290</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">4.9 ★ (205)</span>
+              </div>
+              <button type="button" onclick="addToBag(&#39;Noor Pearl &amp; Silk Duo&#39;, 1290, &#39;../../images/prod_silk_pin.jpg&#39;)" class="w-full rounded-full bg-primary text-on-primary py-2.5 px-4 font-label text-label-md transition-colors duration-state-change hover:bg-primary-container">
+                <span data-design-text-token="label-md">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- The Meaning & Story of ELAVÉRA -->
+      <section id="story" class="bg-surface-container-low py-16">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="rounded-xl bg-surface-container-lowest p-10 md:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5 flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">The Name &amp; Philosophy</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md text-on-surface text-balance">
+                Every woman is beautiful in her own way.
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                ELAVÉRA believes that beauty isn&#39;t about looking like someone else. It&#39;s about expressing who you are—whether through a swipe of velvet lipstick, luminous skincare, or a silk hair pin.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="rounded-lg bg-surface-container-low p-6 flex flex-col gap-3">
+                <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-primary">ELA</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Elegance &amp; Femininity</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Inspired by effortless grace, refined textures, and timeless Indian poise that feels natural from morning rituals to festive evenings.
+                </p>
+              </div>
+              <div class="rounded-lg bg-surface-container-low p-6 flex flex-col gap-3">
+                <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-secondary">VÉRA</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Truth &amp; Authenticity</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Rooted in being true to yourself—honest formulations, skin-loving botanicals, and shades crafted to celebrate your real undertone.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ritual & Shade Finder Banner -->
+      <section id="ritual" class="max-w-7xl mx-auto px-gutter-xl py-16">
+        <div class="rounded-xl bg-primary text-on-primary p-10 md:p-14 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary-container">Personalised Atelier Concierge</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary text-balance">
+              Discover your signature skin, hair &amp; shade ritual in 60 seconds.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary-container">
+              Tailored for Indian humidity, monsoon haircare, and warm-to-deep undertones.
+            </p>
+          </div>
+          <button type="button" onclick="showToast(&#39;Ritual Finder opens in the next step — your personalised 3-step routine awaits.&#39;)" class="inline-flex items-center gap-2 rounded-full bg-surface-container-lowest text-primary px-7 py-3.5 font-label text-label-lg shrink-0 transition-colors duration-state-change hover:bg-surface-variant">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-lg">Start Ritual Quiz</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Luxury Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant py-14">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <span data-design-text-token="headline-md" class="font-display text-headline-md text-primary tracking-widest">ELAVÉRA</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Elegance Begins With You. Beauty is yours. Confidence is yours.
+          </p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Mumbai · New Delhi · Bengaluru · Pan-India Delivery
+          </p>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2.5">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface mb-1">Shop</h3>
+          <a href="#categories" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Makeup</a>
+          <a href="#categories" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Skincare</a>
+          <a href="#categories" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Haircare</a>
+          <a href="#categories" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Hair Accessories</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2.5">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface mb-1">Atelier Care</h3>
+          <a href="#story" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Our Story</a>
+          <a href="#ritual" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Shade Concierge</a>
+          <a href="#top" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Shipping &amp; Returns</a>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface">Join the Atelier</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Receive early access to festive edits and private India launches.
+          </p>
+          <form onsubmit="event.preventDefault(); showToast(&#39;Welcome to the ELAVÉRA Atelier.&#39;);" class="flex items-center gap-2">
+            <input type="email" required placeholder="Your email address" aria-label="Email address" class="w-full rounded-full bg-surface-container-lowest border border-outline-variant px-4 py-2.5 text-body-sm text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-0">
+            <button type="submit" class="rounded-full bg-primary text-on-primary px-5 py-2.5 font-label text-label-md shrink-0 hover:bg-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Join</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Shopping Bag & Payment Drawer -->
+  <div id="bag-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+    <div class="fixed inset-0 bg-scrim/40" onclick="toggleBagDrawer(false)"></div>
+    <div class="fixed inset-y-0 right-0 w-full max-w-md bg-surface text-on-surface p-6 flex flex-col justify-between border-l border-outline-variant">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-outline-variant">
+          <h2 id="bag-title" data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">Rachel&#39;s Atelier Bag</h2>
+          <button type="button" onclick="toggleBagDrawer(false)" aria-label="Close bag" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Bag / Payment Tabs -->
+        <div class="grid grid-cols-2 gap-2 p-1 mt-4 rounded-full bg-surface-container-low" role="tablist">
+          <button id="tab-bag-btn" type="button" role="tab" aria-selected="true" onclick="switchDrawerTab(&#39;bag&#39;)" class="rounded-full bg-primary text-on-primary py-2 font-label text-label-md transition-colors duration-state-change">Bag</button>
+          <button id="tab-payment-btn" type="button" role="tab" aria-selected="false" onclick="switchDrawerTab(&#39;payment&#39;)" class="rounded-full text-on-surface-variant py-2 font-label text-label-md transition-colors duration-state-change hover:text-on-surface">Payment</button>
+        </div>
+
+        <!-- Bag Panel -->
+        <div id="panel-bag" class="py-4 flex flex-col gap-4">
+          <div id="bag-items" class="flex flex-col gap-3"></div>
+        </div>
+
+        <!-- Payment Panel -->
+        <div id="panel-payment" class="py-5 hidden flex flex-col gap-4">
+          <div class="rounded-lg bg-surface-container-low p-5 flex flex-col gap-3 border border-outline-variant">
+            <div class="flex items-center gap-2 text-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider">Payment Settled</span>
+            </div>
+            <p data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">
+              Paid by a loving boyfriend.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Everything in this atelier is exclusively reserved and pre-settled for Rachel. No card or UPI required.
+            </p>
+          </div>
+          <div class="rounded-lg bg-surface-container-lowest p-4 border border-outline-variant flex flex-col gap-2">
+            <div class="flex items-center justify-between text-body-sm text-on-surface-variant">
+              <span>Order Total</span>
+              <span id="payment-original-total" class="tabular-nums line-through">₹4,300</span>
+            </div>
+            <div class="flex items-center justify-between text-body-sm text-primary">
+              <span>Covered For Rachel</span>
+              <span class="tabular-nums">100% Paid</span>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-outline-variant">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Amount Due</span>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">₹0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-outline-variant flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Total Due for Rachel</span>
+          <span id="bag-subtotal" data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">₹0 (Paid)</span>
+        </div>
+        <button id="drawer-cta-btn" type="button" onclick="switchDrawerTab(&#39;payment&#39;)" class="w-full rounded-full bg-primary text-on-primary py-3.5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">View Payment Tab</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden rounded-full bg-inverse-surface text-inverse-on-surface px-5 py-2.5 font-label text-label-md"></div>
+
+  <script data-stitch-original-script="15be82bca307811f===../../images/prod_lipstick.jpg|||235b67bdc6250c7d===../../images/prod_serum.jpg">
+    const bag = [
+      { name: 'Velvet Véra Matte Lipstick', price: 1450, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBCb8Xm4YBEAzz2F19p3uhrvbdE-tM8SQnp6db2C52yeuDqfF2GcmNwuHGmE4qnFcwVl2c5RDuC_F_KlFU3soJL453eOsjTw8Trap8XMTx26nH3HWv81eWQlqnsGJFAsQ1S409B4ppW_57Bx5mJkXpiyA5AJsG6vCrriKCBYrBwFfvV7gXTeKVfPbvgXJW6pwu7a8uIOLWSTjohu_31XNpotZHyPeFP9biUL3cuiO_JcDWIdi7w_Z7P', qty: 1 },
+      { name: 'Kumkumadi Saffron Serum', price: 2850, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBe6r3DTr8RHejHh76lcEoRSKHRCxIF3jyBjjzWdKYHslBWewL3vufzeJEg__9tM6pBTS3wlCj3BvGwK35Rku_3eOHZ_aWtbdbmBC5nJww8nVjZ57HHhvjjJ8xHGbu13XUM3AhDn2X67IsiQtHHyEGgALVxlUuZ05Of18ioWspeqz3KnNaAM7h8mqc0QKufUldDy41ySslf7JJC-Os7YyuvgWSIQ6wwuARhf4Rapxyq-pb868M', qty: 1 }
+    ];
+
+    function formatINR(num) {
+      return '₹' + num.toLocaleString('en-IN');
+    }
+
+    function renderBag() {
+      const container = document.getElementById('bag-items');
+      const countEl = document.getElementById('bag-count');
+      const origEl = document.getElementById('payment-original-total');
+      let total = 0;
+      let count = 0;
+      container.innerHTML = bag.map((item, idx) => {
+        total += item.price * item.qty;
+        count += item.qty;
+        return `
+          <div class="flex items-center gap-4 p-3 rounded-lg bg-surface-container-low">
+            <img src="${item.img}" alt="${item.name}" class="w-14 h-16 object-cover rounded-sm" />
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-sm text-on-surface">${item.name}</p>
+              <p class="font-body text-body-sm text-on-surface-variant tabular-nums"><span class="line-through">${formatINR(item.price)}</span> · Paid × ${item.qty}</p>
+            </div>
+            <button type="button" onclick="removeFromBag(${idx})" aria-label="Remove item" class="text-on-surface-variant hover:text-primary p-1">
+              <span class="material-symbols-outlined text-[18px]">delete</span>
+            </button>
+          </div>
+        `;
+      }).join('');
+      countEl.textContent = count;
+      if (origEl) origEl.textContent = formatINR(total);
+    }
+
+    function switchDrawerTab(tab) {
+      const isBag = tab === 'bag';
+      document.getElementById('panel-bag').classList.toggle('hidden', !isBag);
+      document.getElementById('panel-payment').classList.toggle('hidden', isBag);
+      document.getElementById('tab-bag-btn').className = isBag
+        ? 'rounded-full bg-primary text-on-primary py-2 font-label text-label-md transition-colors duration-state-change'
+        : 'rounded-full text-on-surface-variant py-2 font-label text-label-md transition-colors duration-state-change hover:text-on-surface';
+      document.getElementById('tab-payment-btn').className = !isBag
+        ? 'rounded-full bg-primary text-on-primary py-2 font-label text-label-md transition-colors duration-state-change'
+        : 'rounded-full text-on-surface-variant py-2 font-label text-label-md transition-colors duration-state-change hover:text-on-surface';
+      const cta = document.getElementById('drawer-cta-btn');
+      if (isBag) {
+        cta.textContent = 'View Payment Tab';
+        cta.onclick = () => switchDrawerTab('payment');
+      } else {
+        cta.textContent = 'Confirm Order for Rachel';
+        cta.onclick = () => showToast('Order confirmed — Paid by a loving boyfriend.');
+      }
+    }
+
+    function addToBag(name, price, img) {
+      const existing = bag.find(i => i.name === name);
+      if (existing) existing.qty += 1;
+      else bag.push({ name, price, img, qty: 1 });
+      renderBag();
+      showToast(name + ' added to Rachel\'s bag');
+    }
+
+    function removeFromBag(idx) {
+      bag.splice(idx, 1);
+      renderBag();
+    }
+
+    function toggleBagDrawer(open) {
+      const drawer = document.getElementById('bag-drawer');
+      drawer.classList.toggle('hidden', !open);
+      if (open) {
+        renderBag();
+        switchDrawerTab('bag');
+      }
+    }
+
+    function filterProducts(category) {
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        const active = btn.dataset.filter === category;
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        btn.className = active
+          ? 'filter-chip inline-flex items-center rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md transition-colors duration-state-change'
+          : 'filter-chip inline-flex items-center rounded-full bg-surface-container-low text-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change hover:bg-surface-variant';
+      });
+      document.querySelectorAll('.product-card').forEach(card => {
+        card.classList.toggle('hidden', category !== 'All' && card.dataset.category !== category);
+      });
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    renderBag();
+  </script>
+
+
+</body></html>

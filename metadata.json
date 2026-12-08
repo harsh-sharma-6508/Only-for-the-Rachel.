@@ -1,0 +1,8 @@
+{
+  "name": "ELAVÉRA",
+  "description": "ELAVÉRA — Luxury Indian makeup, botanical skincare, haircare, and mulberry silk hair accessories curated exclusively for Rachel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

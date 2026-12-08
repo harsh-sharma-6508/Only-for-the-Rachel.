@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELAVÉRA — Rachel&#39;s Checkout</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3389fdd6c3d05f5f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E1B18',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#33302C',
+        'on-primary-container': '#F7EFEA',
+        'secondary': '#76592D',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFD7A0',
+        'on-secondary-container': '#291800',
+        'tertiary': '#4A4642',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#625D5A',
+        'on-tertiary-container': '#F3F0F2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'accent': '#C6A87C',
+        'background': '#FBF9F6',
+        'on-background': '#1B1C1A',
+        'surface': '#FBF9F6',
+        'surface-dim': '#DBDAD7',
+        'surface-bright': '#FBF9F6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F3F0',
+        'surface-container': '#EFEEEB',
+        'surface-container-high': '#EAE8E5',
+        'surface-container-highest': '#E4E2DF',
+        'on-surface': '#1B1C1A',
+        'surface-variant': '#EBE1D8',
+        'on-surface-variant': '#4C4640',
+        'outline': '#7D766F',
+        'outline-variant': '#CEC5BD',
+        'inverse-surface': '#30312F',
+        'inverse-on-surface': '#F2F0ED',
+        'inverse-primary': '#CCC5C0',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Top Dedication Bar -->
+    <div class="bg-primary text-on-primary py-1.5 px-4 text-center">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm">
+        Only for Rachel · Express India Delivery
+      </p>
+    </div>
+
+    <!-- Mobile Contextual Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="px-4 py-3 flex items-center justify-between gap-2">
+        <a href="../flagship-home-mobile/ElaveraStorefrontMobile.html" aria-label="Back to Storefront" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#1E1B18" stroke-width="1.4"></circle>
+            <path d="M14 13H24M14 20H22M14 27H24M14 13V27" stroke="#1E1B18" stroke-width="1.6" stroke-linecap="round"></path>
+            <path d="M21 15L24.5 25L28 15" stroke="#C6A87C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-primary tracking-widest">ELAVÉRA</span>
+        </div>
+
+        <span class="material-symbols-outlined text-[20px] text-secondary" aria-hidden="true">lock</span>
+      </div>
+    </header>
+
+    <main class="flex-1 px-4 py-6 flex flex-col gap-5">
+
+      <!-- Heading -->
+      <div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary tracking-widest">Only for Rachel</span>
+        <h1 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-on-surface mt-0.5">
+          Atelier Checkout
+        </h1>
+      </div>
+
+      <!-- Delivery Card -->
+      <section class="rounded bg-surface-container-lowest p-4 border border-outline-variant flex flex-col gap-2">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Delivering to Rachel</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Tomorrow</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          14th Road, Bandra West, Mumbai 400050
+        </p>
+      </section>
+
+      <!-- Gift Wrap Card -->
+      <section class="rounded bg-surface-container-lowest p-4 border border-outline-variant flex flex-col gap-1.5">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Porcelain Ribbon Box</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Included</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant italic">
+          &#34;Elegance Begins With You.&#34;
+        </p>
+      </section>
+
+      <!-- Payment Tab Section -->
+      <section class="rounded bg-primary text-on-primary p-5 flex flex-col gap-2.5">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary-container tracking-widest">Payment Tab · Settled</span>
+          <span class="material-symbols-outlined text-[18px] text-secondary-container" aria-hidden="true">favorite</span>
+        </div>
+        <h2 data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile text-on-primary">
+          Paid by a loving boyfriend.
+        </h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary-container">
+          Everything in Rachel&#39;s bag is 100% pre-paid and complimentary.
+        </p>
+      </section>
+
+      <!-- Order Summary -->
+      <section class="rounded bg-surface-container-lowest p-4 border border-outline-variant flex flex-col gap-3">
+        <div class="flex items-center justify-between pb-2 border-b border-outline-variant">
+          <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Rachel&#39;s Bag (3)</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">All Covered</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCb8Xm4YBEAzz2F19p3uhrvbdE-tM8SQnp6db2C52yeuDqfF2GcmNwuHGmE4qnFcwVl2c5RDuC_F_KlFU3soJL453eOsjTw8Trap8XMTx26nH3HWv81eWQlqnsGJFAsQ1S409B4ppW_57Bx5mJkXpiyA5AJsG6vCrriKCBYrBwFfvV7gXTeKVfPbvgXJW6pwu7a8uIOLWSTjohu_31XNpotZHyPeFP9biUL3cuiO_JcDWIdi7w_Z7P" alt="Velvet Véra Lipstick" class="w-12 h-14 object-cover rounded-sm shrink-0" data-stitch-original-src="15be82bca307811f===../../images/prod_lipstick.jpg">
+          <div class="flex-1 min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Velvet Véra Lipstick</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant line-through tabular-nums">₹1,450</p>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Paid</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe6r3DTr8RHejHh76lcEoRSKHRCxIF3jyBjjzWdKYHslBWewL3vufzeJEg__9tM6pBTS3wlCj3BvGwK35Rku_3eOHZ_aWtbdbmBC5nJww8nVjZ57HHhvjjJ8xHGbu13XUM3AhDn2X67IsiQtHHyEGgALVxlUuZ05Of18ioWspeqz3KnNaAM7h8mqc0QKufUldDy41ySslf7JJC-Os7YyuvgWSIQ6wwuARhf4Rapxyq-pb868M" alt="Kumkumadi Serum" class="w-12 h-14 object-cover rounded-sm shrink-0" data-stitch-original-src="235b67bdc6250c7d===../../images/prod_serum.jpg">
+          <div class="flex-1 min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Kumkumadi Serum</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant line-through tabular-nums">₹2,850</p>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Paid</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW5CHGUrKW6C1z9jw7rhxp6VE72OLGU3RsmzFjLuXo1eYLnL6XwdP6MQXhrpLmzFhbVIQipbktFICq4Ndi7F2A8wpKOWyCRV6hJWb49USoMwlHMaC52lZWt--5EFdRcFwl1O_PHY9_lZD2MJG8TsE9sSA5KK3exWgPTkG61Wgfx5ASCH7L16pU2SjZMHtptzvz-k0TzY0MMG2dBIJ0zNu0vBKQgYiNB_DLKYQpmTu5eVFYvb1JDyW_" alt="Noor Pearl &amp; Silk Duo" class="w-12 h-14 object-cover rounded-sm shrink-0" data-stitch-original-src="f789f1b7a8d12fb4===../../images/prod_silk_pin.jpg">
+          <div class="flex-1 min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Noor Pearl &amp; Silk Duo</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant line-through tabular-nums">₹1,290</p>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Paid</span>
+        </div>
+
+        <div class="pt-3 border-t border-outline-variant flex items-center justify-between">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Amount Due</span>
+          <span data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile text-primary tabular-nums">₹0</span>
+        </div>
+      </section>
+
+      <!-- Confirm CTA -->
+      <button type="button" onclick="document.getElementById(&#39;m-confirm&#39;).classList.remove(&#39;hidden&#39;)" class="w-full rounded-full bg-primary text-on-primary py-3.5 font-label text-label-lg">
+        Complete Rachel&#39;s Order
+      </button>
+
+    </main>
+
+  </div>
+
+  <!-- Mobile Confirmation Modal -->
+  <div id="m-confirm" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Order Confirmed">
+    <div class="fixed inset-0 bg-scrim/50" onclick="document.getElementById(&#39;m-confirm&#39;).classList.add(&#39;hidden&#39;)"></div>
+    <div class="relative z-10 w-full rounded-lg bg-surface p-6 border border-outline-variant flex flex-col items-center text-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+      </div>
+      <span class="font-label text-label-sm uppercase text-secondary">Only for Rachel</span>
+      <h2 class="font-display text-headline-lg-mobile text-on-surface">Order Confirmed</h2>
+      <p class="font-body text-body-sm text-on-surface-variant">Paid by a loving boyfriend. Arriving tomorrow in Mumbai.</p>
+      <button type="button" onclick="document.getElementById(&#39;m-confirm&#39;).classList.add(&#39;hidden&#39;)" class="w-full rounded-full bg-primary text-on-primary py-2.5 font-label text-label-md">
+        Done
+      </button>
+    </div>
+  </div>
+
+
+</body></html>

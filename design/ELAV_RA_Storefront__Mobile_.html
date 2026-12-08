@@ -1,0 +1,453 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELAVÉRA — Elegance Begins With You</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3389fdd6c3d05f5f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E1B18',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#33302C',
+        'on-primary-container': '#F7EFEA',
+        'secondary': '#76592D',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFD7A0',
+        'on-secondary-container': '#291800',
+        'tertiary': '#4A4642',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#625D5A',
+        'on-tertiary-container': '#F3F0F2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'accent': '#C6A87C',
+        'background': '#FBF9F6',
+        'on-background': '#1B1C1A',
+        'surface': '#FBF9F6',
+        'surface-dim': '#DBDAD7',
+        'surface-bright': '#FBF9F6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F3F0',
+        'surface-container': '#EFEEEB',
+        'surface-container-high': '#EAE8E5',
+        'surface-container-highest': '#E4E2DF',
+        'on-surface': '#1B1C1A',
+        'surface-variant': '#EBE1D8',
+        'on-surface-variant': '#4C4640',
+        'outline': '#7D766F',
+        'outline-variant': '#CEC5BD',
+        'inverse-surface': '#30312F',
+        'inverse-on-surface': '#F2F0ED',
+        'inverse-primary': '#CCC5C0',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-primary text-on-primary py-1.5 px-4 text-center">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm">
+        Only for Rachel · Free Pan-India Express Delivery
+      </p>
+    </div>
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="px-4 py-3 flex items-center justify-between gap-2">
+        <button type="button" onclick="toggleMobileMenu(true)" aria-label="Open menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+
+        <a href="#top" class="flex items-center gap-2">
+          <svg width="26" height="26" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#1E1B18" stroke-width="1.4"></circle>
+            <path d="M14 13H24M14 20H22M14 27H24M14 13V27" stroke="#1E1B18" stroke-width="1.6" stroke-linecap="round"></path>
+            <path d="M21 15L24.5 25L28 15" stroke="#C6A87C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-primary tracking-widest">ELAVÉRA</span>
+        </a>
+
+        <button type="button" onclick="toggleBagDrawer(true)" aria-label="Shopping Bag" class="inline-flex items-center gap-1.5 rounded-full bg-primary text-on-primary px-3.5 py-1.5 font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+          <span id="mobile-bag-count" class="tabular-nums">2</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Mobile Hero -->
+      <section class="px-4 pt-6 pb-10 flex flex-col gap-5">
+        <div class="rounded-lg overflow-hidden bg-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNSHOyvILhlM2ugYBEArO9PgSbP5FT-hoErn_tCiH3t4t7dUmY7rya0yRTnBQp0X2Mwz8elNuP3tx5dWJKQ_euNLmZkKLLOa934w3WO2hRLzKjvabSYVZSYM4AZO5GoOBXHri7Q_0l5B9tufozjIEe-3MbARj-3L-RwyAnAn9m4H6lcAMJVw8iQ5Uip1h9Lh0pnYcxioLORWbiuhXXohM8UrgvxTFXv5Qnt23Iwh-I2KMyH4jdwPJbTw" alt="Indian woman wearing ELAVÉRA deep burgundy velvet lipstick and pearl hair pin" class="w-full aspect-[3/4] object-cover" data-stitch-original-src="763550ddc907e8ff===../../images/hero_editorial.jpg">
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary tracking-widest">
+            Beauty Is Yours · Confidence Is Yours
+          </span>
+          <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">
+            Elegance Begins With You.
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Luxury makeup, botanical skincare, haircare, and mulberry silk hair accessories crafted for Indian women.
+          </p>
+          <div class="flex flex-col gap-2.5 pt-1">
+            <a href="#bestsellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary py-3 px-6 font-label text-label-lg">
+              <span data-design-text-token="label-lg">Explore Collections</span>
+            </a>
+            <a href="#ritual" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface py-3 px-6 font-label text-label-lg">
+              <span data-design-text-token="label-lg">Find Your Ritual</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile Categories 2x2 Grid -->
+      <section id="categories" class="bg-surface-container-low px-4 py-10">
+        <div class="mb-6">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Curated Departments</span>
+          <h2 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-on-surface mt-1">
+            Shop Every Ritual
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 items-stretch">
+          <a href="#bestsellers" onclick="filterProducts(&#39;Makeup&#39;)" class="flex flex-col h-full rounded bg-surface-container-lowest p-3 gap-2.5">
+            <div class="aspect-[4/3] w-full rounded-sm overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFKCWmMt16mP2pr_uUeFaqYy1EFOmyGbISaLXTLn9loDef6z1lPCLhO3Kx1bS6NZ0hN2eNA9DVh1Nx3VuuCBs4jcOqP6yTVyEgPWmOlRSNp5pQi-tUqQGZcI17MbR4sOxMqQZe384mAXSCSuNq-EebGxqqf77l84_cy2G73QgJr7PUPhXQZuhJWztyf0sLOg9NJLGCJHmaM0A257eLWMpwhUO1wFs_UBV3rIP3_vvT01IOMxk" alt="Makeup" class="w-full h-full object-cover" data-stitch-original-src="360b02b4c7abb557===../../images/cat_makeup.jpg">
+            </div>
+            <div class="flex items-center justify-between gap-1 mt-auto">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Makeup</span>
+              <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#bestsellers" onclick="filterProducts(&#39;Skincare&#39;)" class="flex flex-col h-full rounded bg-surface-container-lowest p-3 gap-2.5">
+            <div class="aspect-[4/3] w-full rounded-sm overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZCX9f5TqkNnC93CAFR4KQATZMXfsfmE7ZLbqGcqnUNANpU9mZCCN2RLmtO0KuY2K973orYQY9VVkPKuJDX-kLdCpDXwrGv6nvJX69BmornFcwwRs7dMYh87pPAIslTGp4fU9KudzWrC3ciBRNCbIG4Zt8hSh-5INIE1blN8Glr7AV0F-GwcbKMRwNMg0hZAaxNCSDp5XtLttIK66amN2gqQ4bpthfxIuI6QTARNnrsGUFu39Ozw" alt="Skincare" class="w-full h-full object-cover" data-stitch-original-src="4c8969dfb2233816===../../images/cat_skincare.jpg">
+            </div>
+            <div class="flex items-center justify-between gap-1 mt-auto">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Skincare</span>
+              <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#bestsellers" onclick="filterProducts(&#39;Haircare&#39;)" class="flex flex-col h-full rounded bg-surface-container-lowest p-3 gap-2.5">
+            <div class="aspect-[4/3] w-full rounded-sm overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCruZ-oKKML8peJDcn0eawcvTNxWjFXdi2jRDEewAX99SKm5KnBbNaDg5Ja0eQ_6AHHITxticRHD7a_t-L6kP6TcUR_XBJGWq2RLNabAWdBfdMgg7xkp4U0M9f7vC7TKFBilxLhmeogCxp2JYNoLm_veMTIniyiJ43pHzOr2OKSNRbDrdY26RCwSRgy8L310PL9bD1zL7lLNRFpcDGgXrEUJSDkXOXokt-P6IdU3JEjnr_ow_Uu0g" alt="Haircare" class="w-full h-full object-cover" data-stitch-original-src="5a3bef6dae37ad62===../../images/cat_haircare.jpg">
+            </div>
+            <div class="flex items-center justify-between gap-1 mt-auto">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Haircare</span>
+              <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#bestsellers" onclick="filterProducts(&#39;Hair Accessories&#39;)" class="flex flex-col h-full rounded bg-surface-container-lowest p-3 gap-2.5">
+            <div class="aspect-[4/3] w-full rounded-sm overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhYaVnjf31erovqC-7biVwGh-hMSqEgOlBDh8X6GDDW5BhG-kKH9prVLYe4mF_NxXLqqH1miZgMw6q-37W68QKNhZ7B8N2Hr9PDKUvle83pAoEF7_NW5uMwT2-eyVUVD0tFrcINCaOTeJD8MIPm-GqQWz7SaAaaXx-dgsZr50jBRwnb1AzyN4bsGwqrEZ9Vv8e0UH9tm5xhXdMbTiq7M5BKUzzdYyfEVqoRekTQOeAWcHHZ8iLZWZqntQgXf4dfg" alt="Hair Accessories" class="w-full h-full object-cover" data-stitch-original-src="10876e43a2c9ddcb===../../images/cat_hair_accessories.jpg">
+            </div>
+            <div class="flex items-center justify-between gap-1 mt-auto">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Accessories</span>
+              <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Mobile Bestsellers -->
+      <section id="bestsellers" class="px-4 py-10">
+        <div class="mb-5">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">The Atelier Edit</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface mt-1">
+            Most Loved Across India
+          </h2>
+        </div>
+
+        <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-4">
+          <button type="button" onclick="filterProducts(&#39;All&#39;)" data-filter="All" class="m-chip shrink-0 rounded-full bg-primary text-on-primary px-4 py-1.5 font-label text-label-md">All</button>
+          <button type="button" onclick="filterProducts(&#39;Makeup&#39;)" data-filter="Makeup" class="m-chip shrink-0 rounded-full bg-surface-container-low text-on-surface px-4 py-1.5 font-label text-label-md">Makeup</button>
+          <button type="button" onclick="filterProducts(&#39;Skincare&#39;)" data-filter="Skincare" class="m-chip shrink-0 rounded-full bg-surface-container-low text-on-surface px-4 py-1.5 font-label text-label-md">Skincare</button>
+          <button type="button" onclick="filterProducts(&#39;Haircare&#39;)" data-filter="Haircare" class="m-chip shrink-0 rounded-full bg-surface-container-low text-on-surface px-4 py-1.5 font-label text-label-md">Haircare</button>
+          <button type="button" onclick="filterProducts(&#39;Hair Accessories&#39;)" data-filter="Hair Accessories" class="m-chip shrink-0 rounded-full bg-surface-container-low text-on-surface px-4 py-1.5 font-label text-label-md">Accessories</button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 items-stretch">
+          <article data-category="Makeup" class="m-card flex flex-col justify-between rounded bg-surface-container-lowest p-3 gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="aspect-[3/4] w-full rounded-sm overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCb8Xm4YBEAzz2F19p3uhrvbdE-tM8SQnp6db2C52yeuDqfF2GcmNwuHGmE4qnFcwVl2c5RDuC_F_KlFU3soJL453eOsjTw8Trap8XMTx26nH3HWv81eWQlqnsGJFAsQ1S409B4ppW_57Bx5mJkXpiyA5AJsG6vCrriKCBYrBwFfvV7gXTeKVfPbvgXJW6pwu7a8uIOLWSTjohu_31XNpotZHyPeFP9biUL3cuiO_JcDWIdi7w_Z7P" alt="Velvet Véra Matte Lipstick" class="w-full h-full object-cover" data-stitch-original-src="15be82bca307811f===../../images/prod_lipstick.jpg">
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Makeup</span>
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Velvet Véra Lipstick</h3>
+            </div>
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹1,450</span>
+              <button type="button" onclick="addToBag(&#39;Velvet Véra Lipstick&#39;, 1450)" class="w-full rounded-full bg-primary text-on-primary py-2 font-label text-label-sm">Add to Bag</button>
+            </div>
+          </article>
+
+          <article data-category="Skincare" class="m-card flex flex-col justify-between rounded bg-surface-container-lowest p-3 gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="aspect-[3/4] w-full rounded-sm overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe6r3DTr8RHejHh76lcEoRSKHRCxIF3jyBjjzWdKYHslBWewL3vufzeJEg__9tM6pBTS3wlCj3BvGwK35Rku_3eOHZ_aWtbdbmBC5nJww8nVjZ57HHhvjjJ8xHGbu13XUM3AhDn2X67IsiQtHHyEGgALVxlUuZ05Of18ioWspeqz3KnNaAM7h8mqc0QKufUldDy41ySslf7JJC-Os7YyuvgWSIQ6wwuARhf4Rapxyq-pb868M" alt="Kumkumadi Saffron Serum" class="w-full h-full object-cover" data-stitch-original-src="235b67bdc6250c7d===../../images/prod_serum.jpg">
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Skincare</span>
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Kumkumadi Serum</h3>
+            </div>
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹2,850</span>
+              <button type="button" onclick="addToBag(&#39;Kumkumadi Serum&#39;, 2850)" class="w-full rounded-full bg-primary text-on-primary py-2 font-label text-label-sm">Add to Bag</button>
+            </div>
+          </article>
+
+          <article data-category="Haircare" class="m-card flex flex-col justify-between rounded bg-surface-container-lowest p-3 gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="aspect-[3/4] w-full rounded-sm overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiTzQdqCbo7hl9oLJgVho-oBv0UuqkhvNpiiBCrVVuAcRbJgzhhtaJRtGbxv5LgjlFW7hFve8yAlKd7-JnaR7eCkL7YfT0LGDX3IuK4KNuN6_pKZkhuEDDFSSL1oW8xb4Oqoo03mwEbNSomuMzGaKCGQ2hXJZ2GW3WczuOyX4npiYnzf9GxBlN9JIe_iVeizcbQHAt2lurMzG-zPkDTT-peVdhdifu8cgQWcOdnEc-kFxbqEzy9L1sZiQx" alt="Hibiscus Silk Hair Elixir" class="w-full h-full object-cover" data-stitch-original-src="1f64bd8fffcc8c85===../../images/prod_hair_elixir.jpg">
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Haircare</span>
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Hibiscus Hair Elixir</h3>
+            </div>
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹1,650</span>
+              <button type="button" onclick="addToBag(&#39;Hibiscus Hair Elixir&#39;, 1650)" class="w-full rounded-full bg-primary text-on-primary py-2 font-label text-label-sm">Add to Bag</button>
+            </div>
+          </article>
+
+          <article data-category="Hair Accessories" class="m-card flex flex-col justify-between rounded bg-surface-container-lowest p-3 gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="aspect-[3/4] w-full rounded-sm overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW5CHGUrKW6C1z9jw7rhxp6VE72OLGU3RsmzFjLuXo1eYLnL6XwdP6MQXhrpLmzFhbVIQipbktFICq4Ndi7F2A8wpKOWyCRV6hJWb49USoMwlHMaC52lZWt--5EFdRcFwl1O_PHY9_lZD2MJG8TsE9sSA5KK3exWgPTkG61Wgfx5ASCH7L16pU2SjZMHtptzvz-k0TzY0MMG2dBIJ0zNu0vBKQgYiNB_DLKYQpmTu5eVFYvb1JDyW_" alt="Noor Pearl &amp; Silk Duo" class="w-full h-full object-cover" data-stitch-original-src="f789f1b7a8d12fb4===../../images/prod_silk_pin.jpg">
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Accessories</span>
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Noor Pearl &amp; Silk Duo</h3>
+            </div>
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface tabular-nums">₹1,290</span>
+              <button type="button" onclick="addToBag(&#39;Noor Pearl &amp; Silk Duo&#39;, 1290)" class="w-full rounded-full bg-primary text-on-primary py-2 font-label text-label-sm">Add to Bag</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile Brand Story: ELA & VÉRA -->
+      <section id="story" class="bg-surface-container-low px-4 py-10 flex flex-col gap-4">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">The Name &amp; Philosophy</span>
+        <h2 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-on-surface">
+          Every woman is beautiful in her own way.
+        </h2>
+        <div class="rounded bg-surface-container-lowest p-4 flex flex-col gap-1.5">
+          <span data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile text-primary">ELA</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Inspired by elegance, femininity, and timeless Indian poise.</p>
+        </div>
+        <div class="rounded bg-surface-container-lowest p-4 flex flex-col gap-1.5">
+          <span data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile text-secondary">VÉRA</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Inspired by truth, authenticity, and embracing who you are.</p>
+        </div>
+      </section>
+
+      <!-- Mobile Ritual CTA -->
+      <section id="ritual" class="px-4 py-10">
+        <div class="rounded-lg bg-primary text-on-primary p-6 flex flex-col gap-4">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary-container">Atelier Concierge</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-primary">
+            Find your skin, hair &amp; shade ritual.
+          </h2>
+          <button type="button" onclick="showToast(&#39;Ritual Finder ready for the next step.&#39;)" class="w-full rounded-full bg-surface-container-lowest text-primary py-3 font-label text-label-md">
+            Start Ritual Quiz
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant px-4 py-8 flex flex-col gap-4 text-center">
+      <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-primary tracking-widest">ELAVÉRA</span>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Elegance Begins With You · Pan-India Luxury Delivery</p>
+    </footer>
+
+  </div>
+
+  <!-- Mobile Menu Drawer -->
+  <div id="mobile-menu" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="fixed inset-0 bg-scrim/40" onclick="toggleMobileMenu(false)"></div>
+    <div class="fixed inset-y-0 left-0 w-72 bg-surface p-6 flex flex-col gap-6">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <span class="font-display text-headline-sm text-primary tracking-widest">ELAVÉRA</span>
+        <button type="button" onclick="toggleMobileMenu(false)" aria-label="Close menu" class="p-1">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-4">
+        <a href="#categories" onclick="toggleMobileMenu(false)" class="font-title text-title-md text-on-surface">Makeup</a>
+        <a href="#categories" onclick="toggleMobileMenu(false)" class="font-title text-title-md text-on-surface">Skincare</a>
+        <a href="#categories" onclick="toggleMobileMenu(false)" class="font-title text-title-md text-on-surface">Haircare</a>
+        <a href="#categories" onclick="toggleMobileMenu(false)" class="font-title text-title-md text-on-surface">Hair Accessories</a>
+        <a href="#story" onclick="toggleMobileMenu(false)" class="font-title text-title-md text-on-surface">Our Story</a>
+        <a href="#ritual" onclick="toggleMobileMenu(false)" class="font-title text-title-md text-on-surface">Ritual Finder</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Mobile Bag & Payment Drawer -->
+  <div id="m-bag-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Rachel&#39;s Bag and Payment">
+    <div class="fixed inset-0 bg-scrim/40" onclick="toggleBagDrawer(false)"></div>
+    <div class="fixed inset-x-0 bottom-0 rounded-t-xl bg-surface text-on-surface p-5 flex flex-col gap-4 border-t border-outline-variant">
+      <div class="flex items-center justify-between">
+        <span class="font-display text-headline-sm text-on-surface">Rachel&#39;s Atelier Bag</span>
+        <button type="button" onclick="toggleBagDrawer(false)" aria-label="Close bag" class="p-1">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="grid grid-cols-2 gap-2 p-1 rounded-full bg-surface-container-low" role="tablist">
+        <button id="m-tab-bag" type="button" onclick="switchMobileTab(&#39;bag&#39;)" class="rounded-full bg-primary text-on-primary py-1.5 font-label text-label-md">Bag</button>
+        <button id="m-tab-pay" type="button" onclick="switchMobileTab(&#39;pay&#39;)" class="rounded-full text-on-surface-variant py-1.5 font-label text-label-md">Payment</button>
+      </div>
+      <div id="m-panel-bag" class="flex flex-col gap-2">
+        <p class="font-body text-body-sm text-on-surface-variant">All selected items are reserved exclusively for Rachel.</p>
+        <div class="flex items-center justify-between pt-2 border-t border-outline-variant">
+          <span class="font-title text-title-sm text-on-surface">Total Due</span>
+          <span class="font-title text-title-md text-primary tabular-nums">₹0 (Paid)</span>
+        </div>
+      </div>
+      <div id="m-panel-pay" class="hidden rounded-lg bg-surface-container-low p-4 flex flex-col gap-2 border border-outline-variant">
+        <span class="font-label text-label-sm uppercase text-primary">Only for Rachel · Settled</span>
+        <p class="font-display text-headline-sm text-on-surface">Paid by a loving boyfriend.</p>
+        <p class="font-body text-body-sm text-on-surface-variant">Everything is complimentary and pre-paid.</p>
+      </div>
+      <button type="button" onclick="switchMobileTab(&#39;pay&#39;); showToast(&#39;Paid by a loving boyfriend.&#39;);" class="w-full rounded-full bg-primary text-on-primary py-3 font-label text-label-md">
+        View Payment Status
+      </button>
+    </div>
+  </div>
+
+  <div id="m-toast" class="fixed bottom-4 left-4 right-4 z-50 hidden rounded-full bg-inverse-surface text-inverse-on-surface px-4 py-2.5 text-center font-label text-label-sm"></div>
+
+  <script>
+    let mCount = 2;
+    function addToBag(name) {
+      mCount += 1;
+      document.getElementById('mobile-bag-count').textContent = mCount;
+      showToast(name + ' added for Rachel');
+    }
+    function toggleMobileMenu(open) {
+      document.getElementById('mobile-menu').classList.toggle('hidden', !open);
+    }
+    function toggleBagDrawer(open) {
+      document.getElementById('m-bag-drawer').classList.toggle('hidden', !open);
+    }
+    function switchMobileTab(tab) {
+      const isBag = tab === 'bag';
+      document.getElementById('m-panel-bag').classList.toggle('hidden', !isBag);
+      document.getElementById('m-panel-pay').classList.toggle('hidden', isBag);
+      document.getElementById('m-tab-bag').className = isBag
+        ? 'rounded-full bg-primary text-on-primary py-1.5 font-label text-label-md'
+        : 'rounded-full text-on-surface-variant py-1.5 font-label text-label-md';
+      document.getElementById('m-tab-pay').className = !isBag
+        ? 'rounded-full bg-primary text-on-primary py-1.5 font-label text-label-md'
+        : 'rounded-full text-on-surface-variant py-1.5 font-label text-label-md';
+    }
+    function filterProducts(cat) {
+      document.querySelectorAll('.m-chip').forEach(btn => {
+        const active = btn.dataset.filter === cat;
+        btn.className = active
+          ? 'm-chip shrink-0 rounded-full bg-primary text-on-primary px-4 py-1.5 font-label text-label-md'
+          : 'm-chip shrink-0 rounded-full bg-surface-container-low text-on-surface px-4 py-1.5 font-label text-label-md';
+      });
+      document.querySelectorAll('.m-card').forEach(card => {
+        card.classList.toggle('hidden', cat !== 'All' && card.dataset.category !== cat);
+      });
+    }
+    function showToast(msg) {
+      const t = document.getElementById('m-toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 2400);
+    }
+  </script>
+
+
+</body></html>
