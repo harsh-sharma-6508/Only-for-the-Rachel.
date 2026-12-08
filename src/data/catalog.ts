@@ -13,14 +13,11 @@ export const HERO_EDITORIAL_IMAGE =
 export const EDITORIAL_ATELIER_BANNER =
   '/src/assets/images/editorial_atelier_ritual_1796729883720.jpg';
 
-const IMG_CAT_MAKEUP =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBFKCWmMt16mP2pr_uUeFaqYy1EFOmyGbISaLXTLn9loDef6z1lPCLhO3Kx1bS6NZ0hN2eNA9DVh1Nx3VuuCBs4jcOqP6yTVyEgPWmOlRSNp5pQi-tUqQGZcI17MbR4sOxMqQZe384mAXSCSuNq-EebGxqqf77l84_cy2G73QgJr7PUPhXQZuhJWztyf0sLOg9NJLGCJHmaM0A257eLWMpwhUO1wFs_UBV3rIP3_vvT01IOMxk';
-const IMG_CAT_SKINCARE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBZCX9f5TqkNnC93CAFR4KQATZMXfsfmE7ZLbqGcqnUNANpU9mZCCN2RLmtO0KuY2K973orYQY9VVkPKuJDX-kLdCpDXwrGv6nvJX69BmornFcwwRs7dMYh87pPAIslTGp4fU9KudzWrC3ciBRNCbIG4Zt8hSh-5INIE1blN8Glr7AV0F-GwcbKMRwNMg0hZAaxNCSDp5XtLttIK66amN2gqQ4bpthfxIuI6QTARNnrsGUFu39Ozw';
-const IMG_CAT_HAIRCARE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCruZ-oKKML8peJDcn0eawcvTNxWjFXdi2jRDEewAX99SKm5KnBbNaDg5Ja0eQ_6AHHITxticRHD7a_t-L6kP6TcUR_XBJGWq2RLNabAWdBfdMgg7xkp4U0M9f7vC7TKFBilxLhmeogCxp2JYNoLm_veMTIniyiJ43pHzOr2OKSNRbDrdY26RCwSRgy8L310PL9bD1zL7lLNRFpcDGgXrEUJSDkXOXokt-P6IdU3JEjnr_ow_Uu0g';
+const IMG_CAT_MAKEUP = '/src/assets/images/prod_eye_quad_1796730942048.jpg';
+const IMG_CAT_SKINCARE = '/src/assets/images/prod_saffron_balm_1796729881102.jpg';
+const IMG_CAT_HAIRCARE = '/src/assets/images/prod_hair_mask_1796729881390.jpg';
 const IMG_CAT_ACCESSORIES =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAhYaVnjf31erovqC-7biVwGh-hMSqEgOlBDh8X6GDDW5BhG-kKH9prVLYe4mF_NxXLqqH1miZgMw6q-37W68QKNhZ7B8N2Hr9PDKUvle83pAoEF7_NW5uMwT2-eyVUVD0tFrcINCaOTeJD8MIPm-GqQWz7SaAaaXx-dgsZr50jBRwnb1AzyN4bsGwqrEZ9Vv8e0UH9tm5xhXdMbTiq7M5BKUzzdYyfEVqoRekTQOeAWcHHZ8iLZWZqntQgXf4dfg';
+  '/src/assets/images/prod_pearl_silk_duo_1796732162831.jpg';
 
 export const DEPARTMENTS: DepartmentCard[] = [
   {
@@ -73,8 +70,7 @@ export const PRODUCTS: Product[] = [
     price: 1450,
     rating: '4.9',
     reviewsCount: 184,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBCb8Xm4YBEAzz2F19p3uhrvbdE-tM8SQnp6db2C52yeuDqfF2GcmNwuHGmE4qnFcwVl2c5RDuC_F_KlFU3soJL453eOsjTw8Trap8XMTx26nH3HWv81eWQlqnsGJFAsQ1S409B4ppW_57Bx5mJkXpiyA5AJsG6vCrriKCBYrBwFfvV7gXTeKVfPbvgXJW6pwu7a8uIOLWSTjohu_31XNpotZHyPeFP9biUL3cuiO_JcDWIdi7w_Z7P',
+    image: '/src/assets/images/prod_velvet_lipstick_1796732162022.jpg',
     alt: 'Velvet Véra Matte Lipstick',
     story:
       'Weightless couture matte pigment infused with cold-pressed rosehip and kokum butter, calibrated for warm-to-deep Indian undertones without feathering.',
@@ -189,8 +185,7 @@ export const PRODUCTS: Product[] = [
     price: 2850,
     rating: '5.0',
     reviewsCount: 312,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBe6r3DTr8RHejHh76lcEoRSKHRCxIF3jyBjjzWdKYHslBWewL3vufzeJEg__9tM6pBTS3wlCj3BvGwK35Rku_3eOHZ_aWtbdbmBC5nJww8nVjZ57HHhvjjJ8xHGbu13XUM3AhDn2X67IsiQtHHyEGgALVxlUuZ05Of18ioWspeqz3KnNaAM7h8mqc0QKufUldDy41ySslf7JJC-Os7YyuvgWSIQ6wwuARhf4Rapxyq-pb868M',
+    image: '/src/assets/images/prod_kumkumadi_serum_1796732162119.jpg',
     alt: 'Kumkumadi Saffron Radiance Serum',
     story:
       'Slow-steeped Pampore saffron stigmas blended with lotus stamen and squalane to brighten dullness and restore luminous bounce overnight.',
@@ -299,8 +294,7 @@ export const PRODUCTS: Product[] = [
     price: 1650,
     rating: '4.8',
     reviewsCount: 149,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDiTzQdqCbo7hl9oLJgVho-oBv0UuqkhvNpiiBCrVVuAcRbJgzhhtaJRtGbxv5LgjlFW7hFve8yAlKd7-JnaR7eCkL7YfT0LGDX3IuK4KNuN6_pKZkhuEDDFSSL1oW8xb4Oqoo03mwEbNSomuMzGaKCGQ2hXJZ2GW3WczuOyX4npiYnzf9GxBlN9JIe_iVeizcbQHAt2lurMzG-zPkDTT-peVdhdifu8cgQWcOdnEc-kFxbqEzy9L1sZiQx',
+    image: '/src/assets/images/prod_hibiscus_elixir_1796732161915.jpg',
     alt: 'Hibiscus & Bhringraj Hair Elixir',
     story:
       'Cold-infusion of crimson hibiscus petals, wild bhringraj, and moringa seed oil that tames monsoon frizz and leaves lengths glossy without residue.',
@@ -343,7 +337,7 @@ export const PRODUCTS: Product[] = [
     price: 1520,
     rating: '4.8',
     reviewsCount: 136,
-    image: IMG_CAT_HAIRCARE,
+    image: '/src/assets/images/prod_bhringraj_tonic_1796732163834.jpg',
     alt: 'ELAVÉRA Bhringraj & Amla Botanical Scalp Tonic',
     story:
       'Water-light leave-in scalp serum combining heritage bhringraj and vitamin-C rich Indian gooseberry with rosemary peptides.',
@@ -364,7 +358,7 @@ export const PRODUCTS: Product[] = [
     price: 1420,
     rating: '4.9',
     reviewsCount: 112,
-    image: IMG_CAT_SKINCARE,
+    image: '/src/assets/images/prod_cleansing_oil_1796730942085.jpg',
     alt: 'Vetiver and Aloe botanical hair cleanser in amber apothecary bottles',
     story:
       'Gentle amino-acid lather steeped with cooling vetiver root and aloe vera juice to purify scalp build-up while preserving natural hair oils.',
@@ -409,8 +403,7 @@ export const PRODUCTS: Product[] = [
     price: 1290,
     rating: '4.9',
     reviewsCount: 205,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAW5CHGUrKW6C1z9jw7rhxp6VE72OLGU3RsmzFjLuXo1eYLnL6XwdP6MQXhrpLmzFhbVIQipbktFICq4Ndi7F2A8wpKOWyCRV6hJWb49USoMwlHMaC52lZWt--5EFdRcFwl1O_PHY9_lZD2MJG8TsE9sSA5KK3exWgPTkG61Wgfx5ASCH7L16pU2SjZMHtptzvz-k0TzY0MMG2dBIJ0zNu0vBKQgYiNB_DLKYQpmTu5eVFYvb1JDyW_',
+    image: '/src/assets/images/prod_pearl_silk_duo_1796732162831.jpg',
     alt: 'Noor Pearl Claw & Mulberry Silk Scrunchie Set',
     story:
       'Hand-finished freshwater pearl hair claw paired with a crease-free 22-momme mulberry silk scrunchie dyed in warm champagne ivory.',
@@ -432,7 +425,7 @@ export const PRODUCTS: Product[] = [
     price: 1490,
     rating: '5.0',
     reviewsCount: 178,
-    image: IMG_CAT_ACCESSORIES,
+    image: '/src/assets/images/prod_scrunchie_trio_1796732165154.jpg',
     alt: 'Champagne Mulberry Silk Scrunchie Trio and pearl pins',
     story:
       'Three hand-stitched 6A-grade mulberry silk scrunchies that glide over strands without snagging, pulling, or leaving afternoon kinks.',
@@ -453,7 +446,7 @@ export const PRODUCTS: Product[] = [
     price: 1890,
     rating: '4.9',
     reviewsCount: 118,
-    image: IMG_CAT_MAKEUP,
+    image: '/src/assets/images/prod_brass_claw_1796730942735.jpg',
     alt: 'Zari & Freshwater Pearl Hair Pin beside velvet beauty pieces',
     story:
       'Crafted by Jaipur artisans using delicate hand-wired freshwater pearls on matte-gold brass, designed to anchor low chignons and soft waves.',
