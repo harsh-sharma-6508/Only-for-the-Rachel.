@@ -7,17 +7,34 @@ import {
   Product,
 } from '../types/elavera';
 
-export const HERO_EDITORIAL_IMAGE =
-  '/src/assets/images/hero_elavera_atelier_1796730327974.jpg';
+import editorialAtelierBannerImg from '../assets/images/editorial_atelier_ritual_1796729883720.jpg';
+import heroEditorialImg from '../assets/images/hero_elavera_atelier_1796730327974.jpg';
+import prodBhringrajTonicImg from '../assets/images/prod_bhringraj_tonic_1796732163834.jpg';
+import prodBrassClawImg from '../assets/images/prod_brass_claw_1796730942735.jpg';
+import prodCleansingOilImg from '../assets/images/prod_cleansing_oil_1796730942085.jpg';
+import prodEyeQuadImg from '../assets/images/prod_eye_quad_1796730942048.jpg';
+import prodEyeRollerImg from '../assets/images/prod_eye_roller_1796730942836.jpg';
+import prodGlowDropsImg from '../assets/images/prod_glow_drops_1796730941841.jpg';
+import prodHairMaskImg from '../assets/images/prod_hair_mask_1796729881390.jpg';
+import prodHibiscusElixirImg from '../assets/images/prod_hibiscus_elixir_1796732161915.jpg';
+import prodKajalKohlImg from '../assets/images/prod_kajal_kohl_1796729880186.jpg';
+import prodKumkumadiSerumImg from '../assets/images/prod_kumkumadi_serum_1796732162119.jpg';
+import prodPearlSilkDuoImg from '../assets/images/prod_pearl_silk_duo_1796732162831.jpg';
+import prodRoseMistImg from '../assets/images/prod_rose_mist_1796729881815.jpg';
+import prodSaffronBalmImg from '../assets/images/prod_saffron_balm_1796729881102.jpg';
+import prodScrunchieTrioImg from '../assets/images/prod_scrunchie_trio_1796732165154.jpg';
+import prodSilkPillowcaseImg from '../assets/images/prod_silk_pillowcase_1796730944210.jpg';
+import prodSilkTintImg from '../assets/images/prod_silk_tint_1796729882010.jpg';
+import prodVelvetLipstickImg from '../assets/images/prod_velvet_lipstick_1796732162022.jpg';
 
-export const EDITORIAL_ATELIER_BANNER =
-  '/src/assets/images/editorial_atelier_ritual_1796729883720.jpg';
+export const HERO_EDITORIAL_IMAGE = heroEditorialImg;
 
-const IMG_CAT_MAKEUP = '/src/assets/images/prod_eye_quad_1796730942048.jpg';
-const IMG_CAT_SKINCARE = '/src/assets/images/prod_saffron_balm_1796729881102.jpg';
-const IMG_CAT_HAIRCARE = '/src/assets/images/prod_hair_mask_1796729881390.jpg';
-const IMG_CAT_ACCESSORIES =
-  '/src/assets/images/prod_pearl_silk_duo_1796732162831.jpg';
+export const EDITORIAL_ATELIER_BANNER = editorialAtelierBannerImg;
+
+const IMG_CAT_MAKEUP = prodEyeQuadImg;
+const IMG_CAT_SKINCARE = prodSaffronBalmImg;
+const IMG_CAT_HAIRCARE = prodHairMaskImg;
+const IMG_CAT_ACCESSORIES = prodPearlSilkDuoImg;
 
 export const DEPARTMENTS: DepartmentCard[] = [
   {
@@ -70,7 +87,7 @@ export const PRODUCTS: Product[] = [
     price: 1450,
     rating: '4.9',
     reviewsCount: 184,
-    image: '/src/assets/images/prod_velvet_lipstick_1796732162022.jpg',
+    image: prodVelvetLipstickImg,
     alt: 'Velvet Véra Matte Lipstick',
     story:
       'Weightless couture matte pigment infused with cold-pressed rosehip and kokum butter, calibrated for warm-to-deep Indian undertones without feathering.',
@@ -93,7 +110,7 @@ export const PRODUCTS: Product[] = [
     price: 1150,
     rating: '4.9',
     reviewsCount: 241,
-    image: '/src/assets/images/prod_kajal_kohl_1796729880186.jpg',
+    image: prodKajalKohlImg,
     alt: 'Surma Obsidian Kajal Kohl pencil beside velvet eye compact',
     story:
       'Inspired by traditional Indian surma rituals, milled with sweet almond oil and camphor for a cooling glide that stays waterline-true through humidity.',
@@ -115,7 +132,7 @@ export const PRODUCTS: Product[] = [
     price: 1680,
     rating: '4.8',
     reviewsCount: 162,
-    image: '/src/assets/images/prod_silk_tint_1796729882010.jpg',
+    image: prodSilkTintImg,
     alt: 'Kamala Rosewood Cheek and Lip Silk Tint frosted glass bottle',
     story:
       'A breathable watercolour flush infused with lotus extract and squalane that melts seamlessly onto bare skin or over foundation.',
@@ -138,7 +155,7 @@ export const PRODUCTS: Product[] = [
     price: 1850,
     rating: '4.9',
     reviewsCount: 138,
-    image: '/src/assets/images/prod_glow_drops_1796730941841.jpg',
+    image: prodGlowDropsImg,
     alt: 'Champagne gold liquid illuminator dropper bottle on travertine stone',
     story:
       'Micro-milled warm champagne pearls suspended in lotus water for a lit-from-within sheen with zero chunky glitter.',
@@ -160,7 +177,7 @@ export const PRODUCTS: Product[] = [
     price: 2250,
     rating: '5.0',
     reviewsCount: 121,
-    image: '/src/assets/images/prod_eye_quad_1796730942048.jpg',
+    image: prodEyeQuadImg,
     alt: 'Four-pan matte espresso and brushed brass warm bronze eyeshadow palette',
     story:
       'Four universally flattering Indian neutral tones—terracotta matte, rosewood suede, warm bronze, and champagne foil—for effortless day-to-festive eyes.',
@@ -185,7 +202,7 @@ export const PRODUCTS: Product[] = [
     price: 2850,
     rating: '5.0',
     reviewsCount: 312,
-    image: '/src/assets/images/prod_kumkumadi_serum_1796732162119.jpg',
+    image: prodKumkumadiSerumImg,
     alt: 'Kumkumadi Saffron Radiance Serum',
     story:
       'Slow-steeped Pampore saffron stigmas blended with lotus stamen and squalane to brighten dullness and restore luminous bounce overnight.',
@@ -207,7 +224,7 @@ export const PRODUCTS: Product[] = [
     price: 1390,
     rating: '4.9',
     reviewsCount: 228,
-    image: '/src/assets/images/prod_rose_mist_1796729881815.jpg',
+    image: prodRoseMistImg,
     alt: 'Kannauj Damask Rose Facial Mist frosted bottle with rose petals',
     story:
       'Harvested at dawn in Kannauj and copper-pot steam distilled into a cloud-fine toning mist that calms redness and primes skin for serums.',
@@ -228,7 +245,7 @@ export const PRODUCTS: Product[] = [
     price: 2490,
     rating: '4.9',
     reviewsCount: 174,
-    image: '/src/assets/images/prod_saffron_balm_1796729881102.jpg',
+    image: prodSaffronBalmImg,
     alt: 'Saffron & Sandalwood Night Balm porcelain jar with saffron strands',
     story:
       'A whipped botanical night soufflé combining Mysore sandalwood, ceramides, and saffron oil to cocoon parched skin while you sleep.',
@@ -249,7 +266,7 @@ export const PRODUCTS: Product[] = [
     price: 1750,
     rating: '4.8',
     reviewsCount: 154,
-    image: '/src/assets/images/prod_cleansing_oil_1796730942085.jpg',
+    image: prodCleansingOilImg,
     alt: 'Frosted amber glass Jasmine & Moringa facial cleansing oil beside white jasmine blossoms',
     story:
       'Cold-pressed moringa and sweet almond oils infused with night-blooming jasmine that effortlessly dissolve matte lipstick and SPF without stripping.',
@@ -271,7 +288,7 @@ export const PRODUCTS: Product[] = [
     price: 1990,
     rating: '4.9',
     reviewsCount: 116,
-    image: '/src/assets/images/prod_eye_roller_1796730942836.jpg',
+    image: prodEyeRollerImg,
     alt: 'Ivory ceramic and brushed brass under-eye peptide roller tube with saffron strands',
     story:
       'A chilled brass rollerball delivering saffron extract, caffeine, and tripeptides to visibly awaken tired under-eyes and smooth fine lines.',
@@ -294,7 +311,7 @@ export const PRODUCTS: Product[] = [
     price: 1650,
     rating: '4.8',
     reviewsCount: 149,
-    image: '/src/assets/images/prod_hibiscus_elixir_1796732161915.jpg',
+    image: prodHibiscusElixirImg,
     alt: 'Hibiscus & Bhringraj Hair Elixir',
     story:
       'Cold-infusion of crimson hibiscus petals, wild bhringraj, and moringa seed oil that tames monsoon frizz and leaves lengths glossy without residue.',
@@ -315,7 +332,7 @@ export const PRODUCTS: Product[] = [
     price: 1950,
     rating: '4.9',
     reviewsCount: 192,
-    image: '/src/assets/images/prod_hair_mask_1796729881390.jpg',
+    image: prodHairMaskImg,
     alt: 'Nourishing Hibiscus & Argan Hair Mask jar with hibiscus flower',
     story:
       'Rich botanical conditioning masque with red hibiscus flower mucilage, cold-pressed argan, and silk amino peptides for weightless bounce.',
@@ -337,7 +354,7 @@ export const PRODUCTS: Product[] = [
     price: 1520,
     rating: '4.8',
     reviewsCount: 136,
-    image: '/src/assets/images/prod_bhringraj_tonic_1796732163834.jpg',
+    image: prodBhringrajTonicImg,
     alt: 'ELAVÉRA Bhringraj & Amla Botanical Scalp Tonic',
     story:
       'Water-light leave-in scalp serum combining heritage bhringraj and vitamin-C rich Indian gooseberry with rosemary peptides.',
@@ -358,7 +375,7 @@ export const PRODUCTS: Product[] = [
     price: 1420,
     rating: '4.9',
     reviewsCount: 112,
-    image: '/src/assets/images/prod_cleansing_oil_1796730942085.jpg',
+    image: prodCleansingOilImg,
     alt: 'Vetiver and Aloe botanical hair cleanser in amber apothecary bottles',
     story:
       'Gentle amino-acid lather steeped with cooling vetiver root and aloe vera juice to purify scalp build-up while preserving natural hair oils.',
@@ -403,7 +420,7 @@ export const PRODUCTS: Product[] = [
     price: 1290,
     rating: '4.9',
     reviewsCount: 205,
-    image: '/src/assets/images/prod_pearl_silk_duo_1796732162831.jpg',
+    image: prodPearlSilkDuoImg,
     alt: 'Noor Pearl Claw & Mulberry Silk Scrunchie Set',
     story:
       'Hand-finished freshwater pearl hair claw paired with a crease-free 22-momme mulberry silk scrunchie dyed in warm champagne ivory.',
@@ -425,7 +442,7 @@ export const PRODUCTS: Product[] = [
     price: 1490,
     rating: '5.0',
     reviewsCount: 178,
-    image: '/src/assets/images/prod_scrunchie_trio_1796732165154.jpg',
+    image: prodScrunchieTrioImg,
     alt: 'Champagne Mulberry Silk Scrunchie Trio and pearl pins',
     story:
       'Three hand-stitched 6A-grade mulberry silk scrunchies that glide over strands without snagging, pulling, or leaving afternoon kinks.',
@@ -446,7 +463,7 @@ export const PRODUCTS: Product[] = [
     price: 1890,
     rating: '4.9',
     reviewsCount: 118,
-    image: '/src/assets/images/prod_brass_claw_1796730942735.jpg',
+    image: prodBrassClawImg,
     alt: 'Zari & Freshwater Pearl Hair Pin beside velvet beauty pieces',
     story:
       'Crafted by Jaipur artisans using delicate hand-wired freshwater pearls on matte-gold brass, designed to anchor low chignons and soft waves.',
@@ -467,7 +484,7 @@ export const PRODUCTS: Product[] = [
     price: 1350,
     rating: '4.9',
     reviewsCount: 167,
-    image: '/src/assets/images/prod_brass_claw_1796730942735.jpg',
+    image: prodBrassClawImg,
     alt: 'Sculptural champagne gold crescent brass hair claw beside a freshwater pearl hair pin',
     story:
       'Ergonomically curved brushed-brass claw with rounded tension teeth for thick Indian hair, paired with a companion freshwater pearl accent pin.',
@@ -489,7 +506,7 @@ export const PRODUCTS: Product[] = [
     price: 3450,
     rating: '5.0',
     reviewsCount: 219,
-    image: '/src/assets/images/prod_silk_pillowcase_1796730944210.jpg',
+    image: prodSilkPillowcaseImg,
     alt: 'Folded 22-momme champagne ivory mulberry silk pillowcase tied with espresso ribbon',
     story:
       'Woven from pure 6A-grade 22-momme mulberry silk with a hidden envelope closure, keeping curls smooth and skincare on your skin all night.',

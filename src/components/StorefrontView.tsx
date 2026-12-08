@@ -472,7 +472,7 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
                   onClick={() => handleSelectDepartment(dept.category)}
                   className="group text-left flex flex-col h-full rounded-lg bg-surface-container-lowest p-2.5 sm:p-4 gap-2.5 lg:gap-4 border border-outline-variant/50 transition-colors hover:border-outline hover:bg-surface-container min-w-0"
                 >
-                  <div className="aspect-[4/3] w-full rounded-sm lg:rounded overflow-hidden bg-surface-container-low">
+                  <div className="aspect-[4/3] w-full shrink-0 rounded-sm lg:rounded overflow-hidden bg-surface-container-low">
                     <ResilientImage
                       src={dept.image}
                       alt={dept.alt}

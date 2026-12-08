@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 interface ResilientImageProps {
   src: string;
@@ -14,6 +14,10 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
   fallbackLabel = 'ELAVÉRA',
 }) => {
   const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    setFailed(false);
+  }, [src]);
 
   if (failed) {
     return (
@@ -38,7 +42,7 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
-      className={className}
+      className={`block ${className}`}
     />
   );
 };
